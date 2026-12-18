@@ -1026,6 +1026,15 @@ jobs:
       judge: "人"
       select: "強制"
       source: "その他"
+  DoomsdayYandere:
+      name: "終末ヤンデレ"
+      team: "恋人陣営"
+      type: "第三陣営系"
+      fortune: "村人"
+      psychic: "村人"
+      judge: "人"
+      select: "強制"
+      source: "その他"
   Hooligan:
       name: "暴徒"
       team: "暴徒陣営"
